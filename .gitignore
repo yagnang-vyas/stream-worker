@@ -13,3 +13,6 @@ htmlcov/
 .ruff_cache/
 dump.rdb
 appendonlydir/
+.env
+node_modules/
+frontend/dist/
